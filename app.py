@@ -129,7 +129,7 @@ if input_df is not None and not input_df.empty:
         st.session_state["result_df"] = result_df
 
     # ---------------- RESULTS & STATE-WISE TOPOLOGY VIEW ----------------
-    if "result_df" in st.session_state:
+    if "result_df" in st.session_state and "State" in st.session_state["result_df"].columns:
         res = st.session_state["result_df"]
 
         col1, col2, col3, col4 = st.columns(4)
